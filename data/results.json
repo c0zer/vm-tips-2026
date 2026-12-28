@@ -1,304 +1,183 @@
 {
-  "updatedAt": "2026-12-28T09:44:49.517Z",
+  "updatedAt": "2026-12-28T09:52:53.599Z",
   "liveMatches": [],
-  "groupMatches": {
-    "Mexico_South Africa": {
-      "result": "1",
-      "goals": 2
-    },
-    "Korea Republic_Czechia": {
-      "result": "1",
-      "goals": 3
-    },
-    "Canada_Bosnia-H.": {
-      "result": "X",
-      "goals": 2
-    },
-    "USA_Paraguay": {
-      "result": "1",
-      "goals": 5
-    },
-    "Qatar_Switzerland": {
-      "result": "X",
-      "goals": 2
-    },
-    "Brazil_Morocco": {
-      "result": "X",
-      "goals": 2
-    },
-    "Haiti_Scotland": {
-      "result": "2",
-      "goals": 1
-    },
-    "Australia_Turkey": {
-      "result": "1",
-      "goals": 2
-    },
-    "Germany_Curaçao": {
-      "result": "1",
-      "goals": 8
-    },
-    "Netherlands_Japan": {
-      "result": "X",
-      "goals": 4
-    },
-    "Ivory Coast_Ecuador": {
-      "result": "1",
-      "goals": 1
-    },
-    "Sweden_Tunisia": {
-      "result": "1",
-      "goals": 6
-    },
-    "Spain_Cape Verde": {
-      "result": "X",
-      "goals": 0
-    },
-    "Belgium_Egypt": {
-      "result": "X",
-      "goals": 2
-    },
-    "Saudi Arabia_Uruguay": {
-      "result": "X",
-      "goals": 2
-    },
-    "Iran_New Zealand": {
-      "result": "X",
-      "goals": 4
-    },
-    "France_Senegal": {
-      "result": "1",
-      "goals": 4
-    },
-    "Iraq_Norway": {
-      "result": "2",
-      "goals": 5
-    },
-    "Argentina_Algeria": {
-      "result": "1",
-      "goals": 3
-    },
-    "Austria_Jordan": {
-      "result": "1",
-      "goals": 4
-    },
-    "Portugal_Congo DR": {
-      "result": "X",
-      "goals": 2
-    },
-    "England_Croatia": {
-      "result": "1",
-      "goals": 6
-    },
-    "Ghana_Panama": {
-      "result": "1",
-      "goals": 1
-    },
-    "Uzbekistan_Colombia": {
-      "result": "2",
-      "goals": 4
-    },
-    "Czechia_South Africa": {
-      "result": "X",
-      "goals": 2
-    },
-    "Switzerland_Bosnia-H.": {
-      "result": "1",
-      "goals": 5
-    },
-    "Canada_Qatar": {
-      "result": "1",
-      "goals": 6
-    },
-    "Mexico_Korea Republic": {
-      "result": "1",
-      "goals": 1
-    },
-    "USA_Australia": {
-      "result": "1",
-      "goals": 2
-    },
-    "Scotland_Morocco": {
-      "result": "2",
-      "goals": 1
-    },
-    "Brazil_Haiti": {
-      "result": "1",
-      "goals": 3
-    },
-    "Turkey_Paraguay": {
-      "result": "2",
-      "goals": 1
-    },
-    "Netherlands_Sweden": {
-      "result": "1",
-      "goals": 6
-    },
-    "Germany_Ivory Coast": {
-      "result": "1",
-      "goals": 3
-    },
-    "Ecuador_Curaçao": {
-      "result": "X",
-      "goals": 0
-    },
-    "Tunisia_Japan": {
-      "result": "2",
-      "goals": 4
-    },
-    "Spain_Saudi Arabia": {
-      "result": "1",
-      "goals": 4
-    },
-    "Belgium_Iran": {
-      "result": "X",
-      "goals": 0
-    },
-    "Uruguay_Cape Verde": {
-      "result": "X",
-      "goals": 4
-    },
-    "New Zealand_Egypt": {
-      "result": "2",
-      "goals": 4
-    },
-    "Argentina_Austria": {
-      "result": "1",
-      "goals": 2
-    },
-    "France_Iraq": {
-      "result": "1",
-      "goals": 3
-    },
-    "Norway_Senegal": {
-      "result": "1",
-      "goals": 5
-    },
-    "Jordan_Algeria": {
-      "result": "2",
-      "goals": 3
-    },
-    "Portugal_Uzbekistan": {
-      "result": "1",
-      "goals": 5
-    },
-    "England_Ghana": {
-      "result": "X",
-      "goals": 0
-    },
-    "Panama_Croatia": {
-      "result": "2",
-      "goals": 1
-    },
-    "Colombia_Congo DR": {
-      "result": "1",
-      "goals": 1
-    },
-    "Switzerland_Canada": {
-      "result": "1",
-      "goals": 3
-    },
-    "Bosnia-H._Qatar": {
-      "result": "1",
-      "goals": 4
-    },
-    "Morocco_Haiti": {
-      "result": "1",
-      "goals": 6
-    },
-    "Scotland_Brazil": {
-      "result": "2",
-      "goals": 3
-    },
-    "Czechia_Mexico": {
-      "result": "2",
-      "goals": 3
-    },
-    "South Africa_Korea Republic": {
-      "result": "1",
-      "goals": 1
-    },
-    "Ecuador_Germany": {
-      "result": "1",
-      "goals": 3
-    },
-    "Curaçao_Ivory Coast": {
-      "result": "2",
-      "goals": 2
-    },
-    "Tunisia_Netherlands": {
-      "result": "2",
-      "goals": 4
-    },
-    "Japan_Sweden": {
-      "result": "X",
-      "goals": 2
-    },
-    "Turkey_USA": {
-      "result": "1",
-      "goals": 5
-    },
-    "Paraguay_Australia": {
-      "result": "X",
-      "goals": 0
-    },
-    "Norway_France": {
-      "result": "2",
-      "goals": 5
-    },
-    "Senegal_Iraq": {
-      "result": "1",
-      "goals": 5
-    },
-    "Uruguay_Spain": {
-      "result": "2",
-      "goals": 1
-    },
-    "Cape Verde_Saudi Arabia": {
-      "result": "X",
-      "goals": 0
-    },
-    "New Zealand_Belgium": {
-      "result": "2",
-      "goals": 6
-    },
-    "Egypt_Iran": {
-      "result": "X",
-      "goals": 2
-    },
-    "Panama_England": {
-      "result": "2",
-      "goals": 2
-    },
-    "Croatia_Ghana": {
-      "result": "1",
-      "goals": 3
-    },
-    "Colombia_Portugal": {
-      "result": "X",
-      "goals": 0
-    },
-    "Congo DR_Uzbekistan": {
-      "result": "1",
-      "goals": 4
-    },
-    "Jordan_Argentina": {
-      "result": "2",
-      "goals": 4
-    },
-    "Algeria_Austria": {
-      "result": "X",
-      "goals": 6
-    }
-  },
+  "groupMatches": {},
   "roundTeams": {
-    "sexton": [],
-    "atton": [],
-    "kvarts": [],
-    "semi": [],
-    "final": [],
-    "winner": "",
-    "thirdPlace": ""
+    "sexton": [
+      "South Africa",
+      "Canada",
+      "Brazil",
+      "Japan",
+      "Germany",
+      "Paraguay",
+      "Netherlands",
+      "Morocco",
+      "Ivory Coast",
+      "Norway",
+      "France",
+      "Sweden",
+      "Mexico",
+      "Ecuador",
+      "England",
+      "Congo DR",
+      "Belgium",
+      "Senegal",
+      "USA",
+      "Bosnia-H.",
+      "Spain",
+      "Austria",
+      "Portugal",
+      "Croatia",
+      "Switzerland",
+      "Algeria",
+      "Australia",
+      "Egypt",
+      "Argentina",
+      "Cape Verde",
+      "Colombia",
+      "Ghana"
+    ],
+    "atton": [
+      "Canada",
+      "Morocco",
+      "Paraguay",
+      "France",
+      "Brazil",
+      "Norway",
+      "Mexico",
+      "England",
+      "Portugal",
+      "Spain",
+      "USA",
+      "Belgium",
+      "Argentina",
+      "Egypt",
+      "Switzerland",
+      "Colombia"
+    ],
+    "kvarts": [
+      "France",
+      "Morocco",
+      "Spain",
+      "Belgium",
+      "Norway",
+      "England",
+      "Argentina",
+      "Switzerland"
+    ],
+    "semi": [
+      "France",
+      "Spain",
+      "England",
+      "Argentina"
+    ],
+    "final": [
+      "Spain",
+      "Argentina"
+    ],
+    "winner": "Spain",
+    "thirdPlace": "England"
   },
-  "goalscorers": {}
+  "goalscorers": {
+    "Kylian Mbappé": 10,
+    "Lionel Messi": 8,
+    "Erling Haaland": 7,
+    "Jude Bellingham": 7,
+    "Harry Kane": 6,
+    "Ousmane Dembélé": 6,
+    "Mikel Oyarzabal": 5,
+    "Julián Quiñones": 4,
+    "Vinicius Junior": 4,
+    "Ismaïla Sarr": 4,
+    "Raúl Jiménez": 3,
+    "Folarin Balogun": 3,
+    "Ismael Saibari": 3,
+    "Kai Havertz": 3,
+    "Deniz Undav": 3,
+    "Elijah Just": 3,
+    "Bradley Barcola": 3,
+    "Yoane Wissa": 3,
+    "Johan Manzambi": 3,
+    "Jonathan David": 3,
+    "Matheus Cunha": 3,
+    "Brian Brobbey": 3,
+    "Cody Gakpo": 3,
+    "Cristiano Ronaldo": 3,
+    "Romelu Lukaku": 3,
+    "Lautaro Martínez": 3,
+    "Charles De Ketelaere": 3,
+    "Bukayo Saka": 3,
+    "Cyle Larin": 2,
+    "Breel Embolo": 2,
+    "Crysencio Summerville": 2,
+    "Daichi Kamada": 2,
+    "Amad Diallo": 2,
+    "Yasin Ayari": 2,
+    "Emam Ashour": 2,
+    "Maximiliano Araújo": 2,
+    "Ramin Rezaeian": 2,
+    "Marko Arnautovic": 2,
+    "Daniel Muñoz": 2,
+    "Ruben Vargas": 2,
+    "Ermin Mahmic": 2,
+    "Anthony Elanga": 2,
+    "Ayase Ueda": 2,
+    "Mostafa Ziko": 2,
+    "Soufiane Rahimi": 2,
+    "Nicolas Pépé": 2,
+    "Habib Diarra": 2,
+    "Pape Gueye": 2,
+    "Leandro Trossard": 2,
+    "Riyad Mahrez": 2,
+    "Youri Tielemans": 2,
+    "Malik Tillman": 2,
+    "Pedro Porro": 2,
+    "Dan Ndoye": 2,
+    "Azzedine Ounahi": 2,
+    "Mikel Merino": 2,
+    "Enzo Fernández": 2,
+    "Ladislav Krejčí": 1,
+    "In-beom Hwang": 1,
+    "Hyun-Gyu Oh": 1,
+    "Jovo Lukić": 1,
+    "Mauricio": 1,
+    "Gio Reyna": 1,
+    "Boualem Khoukhi": 1,
+    "John McGinn": 1,
+    "Nestor Irankunda": 1,
+    "Connor Metcalfe": 1,
+    "Felix Kalu Nmecha": 1,
+    "Livano Comenencia": 1,
+    "Nico Schlotterbeck": 1,
+    "Jamal Musiala": 1,
+    "Nathaniel Brown": 1,
+    "Virgil van Dijk": 1,
+    "Keito Nakamura": 1,
+    "Alexander Isak": 1,
+    "Omar Rekik": 1,
+    "Viktor Gyökeres": 1,
+    "Mattias Svanberg": 1,
+    "Abdulelah Al Amri": 1,
+    "Mohammad Mohebi": 1,
+    "Ibrahim M'Baye": 1,
+    "Aymen Hussein": 1,
+    "Leo Østigård": 1,
+    "Romano Schmid": 1,
+    "Ali Olwan": 1,
+    "Joao Neves": 1,
+    "Martin Baturina": 1,
+    "Petar Musa": 1,
+    "Marcus Rashford": 1,
+    "Caleb Yirenkyi": 1,
+    "Abbosbek Fayzullaev": 1,
+    "Luis Díaz": 1,
+    "Jaminton Campaz": 1,
+    "Michal Sadílek": 1,
+    "Teboho Mokoena": 1,
+    "Granit Xhaka": 1,
+    "Nathan-Dylan Saliba": 1,
+    "Luis Romo": 1,
+    "Alex Freeman": 1,
+    "Matías Galarza": 1
+  }
 }
